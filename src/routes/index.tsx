@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";\nimport type { CSSProperties } from "react";
+import { useEffect, useState } from "react";
+import type { CSSProperties } from "react";
 import { AlertTriangle, Warehouse } from "lucide-react";
 
 export const Route = createFileRoute("/")({ component: StockFlow });
