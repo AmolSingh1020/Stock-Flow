@@ -189,3 +189,6 @@
 
 /* Product identity icons and refined account action */
 .sf-product-name{display:flex;align-items:center;gap:10px;min-width:0}.sf-product-icon{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 34px;border-radius:10px;background:#edf3e8;color:#315e3b;border:1px solid #e0e9d7}.sf-product-name b{min-width:0}.sf-signout{background:#dcebd9!important;color:#173e29!important;border:1px solid #a9c9a2!important;font-size:13px!important;font-weight:700!important;box-shadow:0 2px 5px #071b0d25!important;padding:10px 12px!important;border-radius:10px!important}.sf-signout:hover{background:#c9e1c4!important}
+
+/* Live searched product thumbnails */
+.sf-product-image{overflow:hidden;background:#f1f4ed!important}.sf-product-image img{width:100%;height:100%;object-fit:contain;display:block;padding:2px}.sf-product-image svg{opacity:.65}
