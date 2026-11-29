@@ -46,3 +46,5 @@ function Field({label,value,set}:{label:string;value:string;set:(v:string)=>void
 function Metric({title,value,icon:Icon,tone,note}:any){return <div className="sf-metric"><div className="sf-metric-top"><span>{title}</span><div className={"sf-metric-icon "+tone}><Icon size={18}/></div></div><div className="sf-metric-value">{value}</div>{note&&<div className="sf-metric-bottom">{note}</div>}</div>}
 function StockBar({label,count,total,tone}:{label:string;count:number;total:number;tone:string}){return <div className="sf-stock-row"><span><i className={"sf-dot "+tone}/>{label}</span><b>{count}</b><div className={"sf-track "+tone}><span style={{width:(total?count/total*100:0)+"%"}}/></div></div>}
 function Heading({page,subtitle}:{page:string;subtitle:string}){return <div className="sf-page-heading"><div><p className="sf-eyebrow">STOCKFLOW MODULE</p><h1>{page}</h1><p className="sf-subtitle">{subtitle}</p></div></div>}
+
+// Redeploy trigger: reapply product sales indicators and printable billing receipt.
